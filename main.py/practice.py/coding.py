@@ -60,10 +60,10 @@
 #     total += i
 # print(total)
 
-age = int(input("Enter age: "))
-valid_id = input("Do you have a valid ID? (True/False): ") == "True"
+# age = int(input("Enter age: "))
+# valid_id = input("Do you have a valid ID? (True/False): ") == "True"
 
-if age >= 18 and valid_id:
-    print("You can enter the venue.")
-else:
-    print("You cannot enter the venue.")
+# if age >= 18 and valid_id:
+#     print("You can enter the venue.")
+# else:
+#     print("You cannot enter the venue.")

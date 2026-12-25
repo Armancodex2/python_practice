@@ -6,8 +6,8 @@
 \' - Single quotes
 """
 
-# print("He\nllo\nWorl\nd")
-# print("Hello\tWorld")
+print("He\nllo\nWorl\nd")
+print("Hello\tWorld")
 
 # A\\\nirudh
 # print("A\\\\\\nirudh")

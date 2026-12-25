@@ -1,10 +1,13 @@
-lst = ["Anirudh", "Sanjay", 56, 91.8120, 100, "Surat"]
+marks = [3, 7, 88, 66, 19]
+
+# Update element at index 2
+marks[2] = 100
+
+print(marks)
 
 
-# print(lst[0])
-# print(lst[5])
-# print(lst[-1])
-# print(lst[-5])
+names = ["Anirudh", "Rahul", "Nihar"]
 
-n = len(lst)
-print(f"last element = {lst[n-1]}")
+names[1] = "Armaan"
+
+print(names)
